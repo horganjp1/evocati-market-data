@@ -1,1 +1,171 @@
-{"columns": ["date", "tickers", "topic", "headline", "source"], "data": [["2026-12-13", "PFE", "Big pharma", "At ASH, Pfizer detailed positive phase 3 data for Elrexfio in earlier myeloma lines, though J&J's Tecvayli results looked stronger.", "Endpoints News"], ["2026-12-13", "NVS", "Big pharma", "Novartis said pelabresib with ruxolitinib still beat ruxolitinib alone on spleen shrinkage after nearly three years in myelofibrosis.", "Novartis"], ["2026-12-13", "AZN", "Big pharma", "AstraZeneca is reportedly close to a roughly $10 billion takeover of rare-obesity drugmaker Rhythm Pharmaceuticals.", "Financial Times"], ["2026-12-13", "", "Cell & gene", "Legend Biotech's in vivo CD19/CD20 CAR-T LB2501 showed CAR-T expansion in 22 of 23 lymphoma patients in early testing.", "GlobeNewswire"], ["2026-12-13", "", "Cell & gene", "City of Hope reported a CMV vaccine boosted CD19 CAR-T cells about 440-fold in four aggressive lymphoma patients.", "City of Hope"], ["2026-12-12", "JNJ", "Big pharma", "Full MonumenTAL-6 data showed J&J's Tecvayli-Talvey pairing cut myeloma progression or death risk 89% versus standard regimens.", "Endpoints News"], ["2026-12-12", "NTRA", "Diagnostics", "Research found Natera's Signatera ctDNA test added information beyond MRI tumor volume in predicting response to neoadjuvant therapy.", "GenomeWeb"], ["2026-12-12", "BMY", "Big pharma", "BMS's oral Zenbexus plus daratumumab roughly doubled progression-free survival versus a standard triplet in relapsed myeloma at ASH.", "Targeted Oncology"], ["2026-12-12", "JNJ", "Big pharma", "J&J's trispecific ramantamig, paired with two approved myeloma drugs, produced a 100% response rate in a mid-stage study.", "Fierce Biotech"], ["2026-12-12", "ABBV", "Big pharma", "Epkinly from AbbVie and Genmab cut progression risk about 60% in a phase 3, but showed no survival advantage.", "Fierce Pharma"], ["2026-12-12", "", "Cell & gene", "Beam's base-edited sickle cell therapy risto-cel eliminated severe pain crises in 49 BEACON patients; a BLA could come by year-end.", "STAT"], ["2026-12-12", "GILD", "Cell & gene", "Gilead's Kite presented 18-month minimum follow-up for its BCMA CAR-T anito-cel in late-line myeloma at ASH.", "STAT"], ["2026-12-12", "", "Biotech", "BeOne's Brukinsa plus rituximab beat bendamustine-rituximab on progression-free survival in frontline mantle cell lymphoma, an ASH plenary.", "STAT"], ["2026-12-11", "", "Diagnostics", "Adaptive's clonoSEQ MRD status predicted lymphoma progression-free survival better than PET/CT in a real-world ASH analysis.", "Adaptive Biotechnologies"], ["2026-12-11", "CRL", "Contract research", "Charles River closed a $1.15 billion 0.5% convertible note sale to refinance 2028 notes and revolver borrowings.", "TipRanks"], ["2026-12-11", "LLY", "Big pharma", "FDA approved Lilly's once-daily GLP-1 pill Foundayo for type 2 diabetes, extending its April obesity approval.", "Eli Lilly"], ["2026-12-11", "", "Bioprocessing", "Pyramid Pharma and SHL Medical teamed up on US sterile fill-finish and autoinjector assembly in Costa Mesa, California.", "Pharma Manufacturing"], ["2026-12-11", "", "Policy", "Congress passed a stopgap bill funding FDA, NIH and other agencies through March 19, averting a shutdown.", "NPR"], ["2026-12-11", "", "Biotech", "FDA turned down Vanda's psoriasis antibody imsidolimab over third-party manufacturing issues, not efficacy or safety.", "PR Newswire"], ["2026-12-11", "", "Biotech", "FDA extended its review of Corcept's resubmitted application for relacorilant in Cushing's syndrome.", "Fierce Pharma"], ["2026-12-11", "", "Biotech", "Neumora is cutting about two-thirds of its staff to concentrate on an early-stage obesity program.", "Fierce Biotech"], ["2026-12-11", "", "Biotech", "Oral peptide developer Pinnacle Medicines will go public through a reverse merger with Artiva Biotherapeutics.", "Fierce Biotech"], ["2026-12-11", "", "Biotech", "Epicrispr plans a SPAC merger expected to bring in about $202M for its muscular dystrophy epigenetic therapy.", "Fierce Biotech"], ["2026-12-11", "", "Biotech", "Niroda Therapeutics debuted with $195 million in launch financing.", "The Pharma Letter"], ["2026-12-11", "NTRA", "Diagnostics", "The Colorectal Cancer Alliance picked Natera's Signatera MRD test for its Kleos clinical trial protocol.", "GenomeWeb"], ["2026-12-11", "CAI", "Diagnostics", "Caris widened its AI breast cancer test MI Clarity to pre- and postmenopausal and node-positive patients.", "PR Newswire"], ["2026-12-11", "ILMN", "Tools", "Illumina and Children's Hospital Colorado expanded a pediatric genomics research partnership using Illumina's BioInsight platform.", "GenomeWeb"], ["2026-12-11", "NVS", "Big pharma", "Novartis said interactions with immunosuppressants, not manufacturing, may explain deaths in its paused autoimmune CAR-T trials.", "STAT"], ["2026-12-11", "", "Big pharma", "Sun Pharma completed its purchase of Organon.", "Organon 8-K"], ["2026-12-11", "DHR TMO WAT", "Tools", "Goldman Sachs picked Danaher, Thermo Fisher and Waters as its preferred tools buys heading into 2027.", "GazeWire"], ["2026-12-11", "RGEN", "Bioprocessing", "William Blair named Repligen a top 2027 tools pick; Leerink sees filtration as the business to watch.", "Pharma Manufacturing"], ["2026-12-11", "LONN.SW", "Bioprocessing", "Lonza is adding a small-molecule production line and drying center at Visp, Switzerland, due mid-2028.", "PharmaSource"], ["2026-12-11", "", "Policy", "Switzerland is weighing drug pricing changes among 60 proposals to shield its pharma sector from US pressure.", "Reuters"], ["2026-12-11", "MRK BAYN.DE", "Big pharma", "EU's CHMP recommended approval of a Merck cholesterol drug and Bayer's MRI contrast agent gadoquatrane.", "MedPath"], ["2026-12-11", "", "Biotech", "CHMP also backed Moderna's mRNA flu vaccine, Eisai's taletrectinib and Milestone's etripamil nasal spray.", "Moderna"], ["2026-12-11", "", "Biotech", "BioNTech dropped a planned deal giving its departing founders' new mRNA startup technology rights and a stake.", "Endpoints News"], ["2026-12-11", "", "Biotech", "Ultragenyx founder and CEO Emil Kakkis stepped down abruptly.", "Fierce Biotech"], ["2026-12-11", "", "Biotech", "Priothera raised a $90M Series B to finish Phase 3 testing of ex-Novartis AML drug mocravimod.", "Endpoints News"], ["2026-12-11", "", "Biotech", "Alumis shares jumped about 27% after it filed for FDA approval of its psoriasis drug.", "BioPharmCatalyst"], ["2026-12-11", "", "Cell & gene", "Lyell secured up to $175M in debt financing to support a possible launch of CAR-T ronde-cel.", "GenomeWeb"], ["2026-12-11", "NVO", "Big pharma", "Novo Nordisk will invest £200M to run more obesity and diabetes clinical trials in the UK.", "The Pharma Letter"]], "meta": [{"label": "Method", "value": "Material news on large pharma, biotech and the companies in the indices, from news searches. Each line is a one-sentence summary written for this page, not the publisher's headline; links are not kept. Tickers are tagged only when the item is about that company. Only the last three days are kept."}]}
+{
+ "columns": [
+  "date",
+  "tickers",
+  "topic",
+  "headline",
+  "source"
+ ],
+ "data": [
+  [
+   "2026-12-14",
+   "BMY JNJ",
+   "Big pharma",
+   "Milvexian, the BMS-J&J blood thinner, failed to cut repeat strokes in phase 3, sending BMS shares down about 8%.",
+   "STAT"
+  ],
+  [
+   "2026-12-14",
+   "DHR",
+   "Tools",
+   "Danaher named Cytiva chief Chris Riley to run Diagnostics and Pierre-Alain Ruffieux as Cytiva CEO from January.",
+   "Danaher"
+  ],
+  [
+   "2026-12-14",
+   "GXI.DE",
+   "Bioprocessing",
+   "Berenberg upgraded Gerresheimer to Buy and nearly doubled its target to EUR 47, lifting shares about 7%.",
+   "Investing.com"
+  ],
+  [
+   "2026-12-14",
+   "DGX",
+   "Diagnostics",
+   "Quest will offer Delve Bio's metagenomic sequencing test for meningitis and encephalitis to hospitals starting January 2027.",
+   "Business Wire"
+  ],
+  [
+   "2026-12-14",
+   "ABBV",
+   "Biotech",
+   "Nxera closed its EP4 agonist license with AbbVie, collecting $100 million upfront with up to $1.37 billion in milestones.",
+   "GlobeNewswire"
+  ],
+  [
+   "2026-12-14",
+   "",
+   "Biotech",
+   "Arrowhead agreed to sell a rare pediatric disease priority review voucher for $210 million.",
+   "Business Wire"
+  ],
+  [
+   "2026-12-14",
+   "",
+   "Policy",
+   "The UK medicines regulator issued guidance for assessing personalized mRNA cancer therapies, aiming to speed patient access.",
+   "STAT"
+  ],
+  [
+   "2026-12-13",
+   "",
+   "Cell & gene",
+   "Umoja's in vivo CD22 CAR-T UB-VV400 produced an 83% response rate at the top dose in six patients.",
+   "GlobeNewswire"
+  ],
+  [
+   "2026-12-13",
+   "",
+   "Cell & gene",
+   "IASO Bio's in vivo CD20 CAR-T IASO208 drew responses in 10 of 11 lymphoma patients without lymphodepleting chemotherapy.",
+   "PR Newswire"
+  ],
+  [
+   "2026-12-13",
+   "PFE",
+   "Big pharma",
+   "At ASH, Pfizer detailed positive phase 3 data for Elrexfio in earlier myeloma lines, though J&J's Tecvayli results looked stronger.",
+   "Endpoints News"
+  ],
+  [
+   "2026-12-13",
+   "NVS",
+   "Big pharma",
+   "Novartis said pelabresib with ruxolitinib still beat ruxolitinib alone on spleen shrinkage after nearly three years in myelofibrosis.",
+   "Novartis"
+  ],
+  [
+   "2026-12-13",
+   "AZN",
+   "Big pharma",
+   "AstraZeneca is reportedly close to a roughly $10 billion takeover of rare-obesity drugmaker Rhythm Pharmaceuticals.",
+   "Financial Times"
+  ],
+  [
+   "2026-12-13",
+   "",
+   "Cell & gene",
+   "Legend Biotech's in vivo CD19/CD20 CAR-T LB2501 showed CAR-T expansion in 22 of 23 lymphoma patients in early testing.",
+   "GlobeNewswire"
+  ],
+  [
+   "2026-12-13",
+   "",
+   "Cell & gene",
+   "City of Hope reported a CMV vaccine boosted CD19 CAR-T cells about 440-fold in four aggressive lymphoma patients.",
+   "City of Hope"
+  ],
+  [
+   "2026-12-12",
+   "JNJ",
+   "Big pharma",
+   "Full MonumenTAL-6 data showed J&J's Tecvayli-Talvey pairing cut myeloma progression or death risk 89% versus standard regimens.",
+   "Endpoints News"
+  ],
+  [
+   "2026-12-12",
+   "NTRA",
+   "Diagnostics",
+   "Research found Natera's Signatera ctDNA test added information beyond MRI tumor volume in predicting response to neoadjuvant therapy.",
+   "GenomeWeb"
+  ],
+  [
+   "2026-12-12",
+   "BMY",
+   "Big pharma",
+   "BMS's oral Zenbexus plus daratumumab roughly doubled progression-free survival versus a standard triplet in relapsed myeloma at ASH.",
+   "Targeted Oncology"
+  ],
+  [
+   "2026-12-12",
+   "JNJ",
+   "Big pharma",
+   "J&J's trispecific ramantamig, paired with two approved myeloma drugs, produced a 100% response rate in a mid-stage study.",
+   "Fierce Biotech"
+  ],
+  [
+   "2026-12-12",
+   "ABBV",
+   "Big pharma",
+   "Epkinly from AbbVie and Genmab cut progression risk about 60% in a phase 3, but showed no survival advantage.",
+   "Fierce Pharma"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Cell & gene",
+   "Beam's base-edited sickle cell therapy risto-cel eliminated severe pain crises in 49 BEACON patients; a BLA could come by year-end.",
+   "STAT"
+  ],
+  [
+   "2026-12-12",
+   "GILD",
+   "Cell & gene",
+   "Gilead's Kite presented 18-month minimum follow-up for its BCMA CAR-T anito-cel in late-line myeloma at ASH.",
+   "STAT"
+  ],
+  [
+   "2026-12-12",
+   "",
+   "Biotech",
+   "BeOne's Brukinsa plus rituximab beat bendamustine-rituximab on progression-free survival in frontline mantle cell lymphoma, an ASH plenary.",
+   "STAT"
+  ]
+ ],
+ "meta": [
+  {
+   "label": "Method",
+   "value": "Material news on large pharma, biotech and the companies in the indices, from news searches. Each line is a one-sentence summary written for this page, not the publisher's headline; links are not kept. Tickers are tagged only when the item is about that company. Only the last three days are kept."
+  }
+ ]
+}
