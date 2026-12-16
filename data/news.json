@@ -9,6 +9,69 @@
  "data": [
   [
    "2026-12-16",
+   "WAT",
+   "Tools",
+   "Deutsche Bank moved Waters to Buy from Hold and lifted its price target to $520 from $460.",
+   "MT Newswires"
+  ],
+  [
+   "2026-12-16",
+   "ICLR",
+   "Contract research",
+   "Barclays upgraded ICON to Overweight with a $230 target; shares gained about 7% as tools and CRO stocks rallied.",
+   "GuruFocus"
+  ],
+  [
+   "2026-12-16",
+   "CDNA",
+   "Diagnostics",
+   "TD Cowen began covering CareDx at Buy with a $110 target, citing a transplant testing market above $10 billion.",
+   "Investing.com"
+  ],
+  [
+   "2026-12-16",
+   "BAYN.DE",
+   "Big pharma",
+   "Bayer struck a deal worth about $1 billion with China's Ribo for siRNA heart drugs, paying EUR 34 million upfront.",
+   "Fierce Biotech"
+  ],
+  [
+   "2026-12-16",
+   "GSK",
+   "Big pharma",
+   "GSK licensed Onyx Bio's long-term immune profiling data to build AI models of how autoimmune disease develops.",
+   "STAT"
+  ],
+  [
+   "2026-12-16",
+   "",
+   "Biotech",
+   "Xenon's azetukalner beat placebo by about four points on depression scores in phase 3, sending shares up nearly 30%.",
+   "BioPharma Dive"
+  ],
+  [
+   "2026-12-16",
+   "",
+   "Biotech",
+   "Alkermes' orexin agonist alixorexton reduced daytime sleepiness in idiopathic hypersomnia in phase 2; shares rose over 20%.",
+   "BioPharma Dive"
+  ],
+  [
+   "2026-12-16",
+   "",
+   "Cell & gene",
+   "Adicet will cut about 43% of staff and shelve its off-the-shelf cell therapies to focus on in vivo CAR-T.",
+   "BioPharma Dive"
+  ],
+  [
+   "2026-12-16",
+   "",
+   "Policy",
+   "A new congressional bill would ban prediction markets from offering bets on clinical trial outcomes and FDA approvals.",
+   "STAT"
+  ],
+  [
+   "2026-12-16",
    "GXI.DE",
    "Bioprocessing",
    "Gerresheimer confirmed takeover talks with financial investors reportedly weighing about EUR 45 a share; shares rose about 3%.",
@@ -55,13 +118,6 @@
    "Biotech",
    "Oruka priced an upsized $800 million stock offering at $100 a share after its psoriasis data.",
    "GlobeNewswire"
-  ],
-  [
-   "2026-12-15",
-   "",
-   "Biotech",
-   "Kodiak's KSI-101 met its phase 3 goals in inflammatory macular edema, and the company launched a stock offering.",
-   "Stock Titan"
   ],
   [
    "2026-12-15",
@@ -157,13 +213,6 @@
   [
    "2026-12-15",
    "",
-   "Cell & gene",
-   "Vittoria's CD5 CAR-T VIPER-101 produced responses in 7 of 8 T-cell lymphoma patients, with 6 complete responses.",
-   "GlobeNewswire"
-  ],
-  [
-   "2026-12-15",
-   "",
    "Policy",
    "India said its interim US trade deal keeps generic drug and ingredient exports to the US tariff-free.",
    "Business Standard"
@@ -174,13 +223,6 @@
    "Diagnostics",
    "BillionToOne launched Northstar Clear, a tissue-free blood MRD test showing 96% agreement with tissue-informed assays in colorectal cancer.",
    "GlobeNewswire"
-  ],
-  [
-   "2026-12-15",
-   "DGX",
-   "Diagnostics",
-   "Quest made its $119, 50-plus biomarker lab panel orderable nationwide through Apple's Health app.",
-   "PR Newswire"
   ],
   [
    "2026-12-15",
@@ -242,36 +284,8 @@
    "2026-12-14",
    "",
    "Biotech",
-   "Arrowhead agreed to sell a rare pediatric disease priority review voucher for $210 million.",
-   "Business Wire"
-  ],
-  [
-   "2026-12-14",
-   "",
-   "Policy",
-   "The UK medicines regulator issued guidance for assessing personalized mRNA cancer therapies, aiming to speed patient access.",
-   "STAT"
-  ],
-  [
-   "2026-12-14",
-   "",
-   "Biotech",
-   "Oruka said 89% of psoriasis patients stayed fully clear a year in, after switching to placebo; phase 3 starts 2027.",
-   "StockTitan"
-  ],
-  [
-   "2026-12-14",
-   "",
-   "Biotech",
    "Incyte's mutant-CALR antibody shrank spleens by at least 35% in 54% of JAK-naive myelofibrosis patients, lifting shares about 7%.",
    "Vista Partners"
-  ],
-  [
-   "2026-12-14",
-   "",
-   "Biotech",
-   "Moleculin's Annamycin regimen produced 36-43% complete remissions versus 12% on placebo at an interim look in its pivotal AML trial.",
-   "GlobeNewswire"
   ],
   [
    "2026-12-14",
@@ -293,27 +307,6 @@
    "Cell & gene",
    "Cabaletta paused its autoimmune CAR-T program after a patient death, and its shares fell sharply.",
    "Fierce Biotech"
-  ],
-  [
-   "2026-12-14",
-   "",
-   "Biotech",
-   "Erasca licensed Apeiron's brain-penetrant PRMT5 inhibitor for $80 million cash plus $170 million in stock upfront.",
-   "Pharmaceutical Executive"
-  ],
-  [
-   "2026-12-14",
-   "BRKR",
-   "Tools",
-   "Bruker introduced OpenVue, a single-objective light-sheet microscope with adaptive optics for 3D organoid and tissue imaging.",
-   "Business Wire"
-  ],
-  [
-   "2026-12-14",
-   "ILMN",
-   "Tools",
-   "Illumina and Diatech Pharmacogenetics widened their collaboration to sell pharmacogenetic assays with Illumina sequencers in more countries.",
-   "Business Wire"
   ],
   [
    "2026-12-14",
