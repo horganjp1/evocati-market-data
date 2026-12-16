@@ -11,15 +11,15 @@ const IDX = {
   advtools: "BRKR ILMN TXG TWST RVTY AZTA BIO CTKB",
   bioprocess: "RGEN LONN.SW WST STVN GXI.DE",
   cgt: "MXCT OXB.L CYRX MRVI CDXS",
-  dx: "BLLN CAI CDNA GH NTRA DGX LH TEM",
+  dx: "BLLN CAI CDNA GH NTRA DGX LH TEM IDXX 6869.T QGEN BIM.PA DIA.MI 4544.T HAE MYGN",
   cro: "CRL FTRE ICLR MEDP IQV",
   xbi: "XBI",
   rsp: "RSP",
 };
 const NOTBEFORE = { FTRE: "2023-07-03" }; // Fortrea regular-way trading after Labcorp spin
-const FX = { CHF: "CHFUSD=X", EUR: "EURUSD=X", AUD: "AUDUSD=X", GBp: "GBPUSD=X", GBP: "GBPUSD=X", USD: null };
+const FX = { CHF: "CHFUSD=X", EUR: "EURUSD=X", AUD: "AUDUSD=X", GBp: "GBPUSD=X", GBP: "GBPUSD=X", JPY: "JPYUSD=X", USD: null };
 
-const syms = [...new Set(Object.values(IDX).join(" ").split(" ").concat(["CHFUSD=X", "EURUSD=X", "AUDUSD=X", "GBPUSD=X"]))];
+const syms = [...new Set(Object.values(IDX).join(" ").split(" ").concat(["CHFUSD=X", "EURUSD=X", "AUDUSD=X", "GBPUSD=X", "JPYUSD=X"]))];
 const D = {}, missing = [];
 for (const s of syms) {
   try {
@@ -85,7 +85,7 @@ if (missing.length) meta.push({ label: "Tickers with no data", value: missing.jo
 fs.writeFileSync(process.argv[2] || "indices.json", JSON.stringify({ columns, data, meta }));
 
 // Stock-level share price moves (plain closes, trading currency) to the latest close
-const NAMES = {LLY:"Eli Lilly",MRK:"Merck & Co.",PFE:"Pfizer",ABBV:"AbbVie",JNJ:"Johnson & Johnson",BMY:"Bristol Myers Squibb",AMGN:"Amgen",GILD:"Gilead Sciences",REGN:"Regeneron",AZN:"AstraZeneca",NVS:"Novartis",SNY:"Sanofi",NVO:"Novo Nordisk",GSK:"GSK",TAK:"Takeda",TEVA:"Teva",RHHBY:"Roche","BAYN.DE":"Bayer","CSL.AX":"CSL",A:"Agilent",WAT:"Waters",MTD:"Mettler-Toledo",AVTR:"Avantor",TMO:"Thermo Fisher",DHR:"Danaher",BRKR:"Bruker",ILMN:"Illumina",TXG:"10x Genomics",TWST:"Twist Bioscience",RVTY:"Revvity",AZTA:"Azenta",BIO:"Bio-Rad",CTKB:"Cytek Biosciences",RGEN:"Repligen","LONN.SW":"Lonza",WST:"West Pharmaceutical",STVN:"Stevanato","GXI.DE":"Gerresheimer",MXCT:"MaxCyte","OXB.L":"Oxford Biomedica",CYRX:"Cryoport",MRVI:"Maravai",CDXS:"Codexis",BLLN:"BillionToOne",CAI:"Caris Life Sciences",CDNA:"CareDx",GH:"Guardant Health",NTRA:"Natera",DGX:"Quest Diagnostics",LH:"Labcorp",TEM:"Tempus AI",CRL:"Charles River",FTRE:"Fortrea",ICLR:"ICON",MEDP:"Medpace",IQV:"IQVIA"};
+const NAMES = {LLY:"Eli Lilly",MRK:"Merck & Co.",PFE:"Pfizer",ABBV:"AbbVie",JNJ:"Johnson & Johnson",BMY:"Bristol Myers Squibb",AMGN:"Amgen",GILD:"Gilead Sciences",REGN:"Regeneron",AZN:"AstraZeneca",NVS:"Novartis",SNY:"Sanofi",NVO:"Novo Nordisk",GSK:"GSK",TAK:"Takeda",TEVA:"Teva",RHHBY:"Roche","BAYN.DE":"Bayer","CSL.AX":"CSL",A:"Agilent",WAT:"Waters",MTD:"Mettler-Toledo",AVTR:"Avantor",TMO:"Thermo Fisher",DHR:"Danaher",BRKR:"Bruker",ILMN:"Illumina",TXG:"10x Genomics",TWST:"Twist Bioscience",RVTY:"Revvity",AZTA:"Azenta",BIO:"Bio-Rad",CTKB:"Cytek Biosciences",RGEN:"Repligen","LONN.SW":"Lonza",WST:"West Pharmaceutical",STVN:"Stevanato","GXI.DE":"Gerresheimer",MXCT:"MaxCyte","OXB.L":"Oxford Biomedica",CYRX:"Cryoport",MRVI:"Maravai",CDXS:"Codexis",BLLN:"BillionToOne",CAI:"Caris Life Sciences",CDNA:"CareDx",GH:"Guardant Health",NTRA:"Natera",DGX:"Quest Diagnostics",LH:"Labcorp",TEM:"Tempus AI",IDXX:"IDEXX Laboratories","6869.T":"Sysmex",QGEN:"QIAGEN","BIM.PA":"bioMérieux","DIA.MI":"DiaSorin","4544.T":"H.U. Group (formerly Miraca)",HAE:"Haemonetics",MYGN:"Myriad Genetics",CRL:"Charles River",FTRE:"Fortrea",ICLR:"ICON",MEDP:"Medpace",IQV:"IQVIA"};
 const srows = [];
 for (const [ix, str] of Object.entries(IDX)) {
   if (ix === "xbi" || ix === "rsp") continue;
