@@ -11,8 +11,8 @@
    "2026-12-17",
    "MRK",
    "Big pharma",
-   "Merck and Moderna's mRNA vaccine plus Keytruda improved disease-free survival at an interim look in phase 2 bladder cancer.",
-   "Reuters"
+   "Merck and Moderna said an interim look at their mRNA vaccine plus Keytruda in bladder cancer showed early efficacy signs.",
+   "Fierce Biotech"
   ],
   [
    "2026-12-17",
@@ -27,6 +27,27 @@
    "Biotech",
    "Airfield Bio raised $285 million to move its COPD bispecific antibody into phase 2 testing.",
    "Fierce Biotech"
+  ],
+  [
+   "2026-12-17",
+   "",
+   "Big pharma",
+   "Boehringer Ingelheim will pay Myrio an undisclosed upfront to discover antibodies against up to five intracellular cancer targets.",
+   "GlobeNewswire"
+  ],
+  [
+   "2026-12-17",
+   "",
+   "Biotech",
+   "EyePoint will cut about 59% of remaining staff to focus on its diabetic macular edema drug after wet AMD setbacks.",
+   "BioSpace"
+  ],
+  [
+   "2026-12-17",
+   "",
+   "Cell & gene",
+   "Century Therapeutics filed an IND for CNTY-813, its iPSC-derived islet cell therapy for type 1 diabetes.",
+   "GlobeNewswire"
   ],
   [
    "2026-12-16",
@@ -55,13 +76,6 @@
    "Big pharma",
    "Bayer struck a deal worth about $1 billion with China's Ribo for siRNA heart drugs, paying EUR 34 million upfront.",
    "Fierce Biotech"
-  ],
-  [
-   "2026-12-16",
-   "GSK",
-   "Big pharma",
-   "GSK licensed Onyx Bio's long-term immune profiling data to build AI models of how autoimmune disease develops.",
-   "STAT"
   ],
   [
    "2026-12-16",
@@ -114,13 +128,6 @@
   ],
   [
    "2026-12-16",
-   "",
-   "Cell & gene",
-   "Sobi took an exclusive option on NV Therapeutics' non-viral gene-writing therapy for hemophilia A; terms were not disclosed.",
-   "GlobeNewswire"
-  ],
-  [
-   "2026-12-16",
    "GSK",
    "Big pharma",
    "GSK will buy Clement Therapeutics for up to $1.4 billion, adding an early-stage TSLP/IL-33 bispecific for COPD.",
@@ -149,10 +156,24 @@
   ],
   [
    "2026-12-16",
-   "",
+   "LLY",
    "Big pharma",
-   "Eisai said longtime CEO Haruo Naito will hand the role to his son Keisuke, now COO, in April 2027.",
-   "Fierce Pharma"
+   "The European Commission approved Lilly's Foundayo, a once-daily oral GLP-1 pill for obesity and type 2 diabetes.",
+   "PR Newswire"
+  ],
+  [
+   "2026-12-16",
+   "",
+   "Cell & gene",
+   "FDA is reviewing Kyverna's CAR-T for stiff person syndrome on an accelerated timeline, lifting hopes for autoimmune cell therapy.",
+   "BioSpace"
+  ],
+  [
+   "2026-12-16",
+   "",
+   "Biotech",
+   "AI drug discovery company Terray closed a $157 million Series C backed by NVIDIA.",
+   "Fierce Biotech"
   ],
   [
    "2026-12-15",
@@ -174,13 +195,6 @@
    "Biotech",
    "Oruka priced an upsized $800 million stock offering at $100 a share after its psoriasis data.",
    "GlobeNewswire"
-  ],
-  [
-   "2026-12-15",
-   "GH",
-   "Diagnostics",
-   "Guardant's Infinity blood tests will guide dose selection in Pheast Therapeutics' early trial of an anti-CD24 cancer drug.",
-   "Business Wire"
   ],
   [
    "2026-12-15",
@@ -303,10 +317,10 @@
   ],
   [
    "2026-12-15",
-   "",
-   "Policy",
-   "Medicare's $50-a-month obesity drug pilot topped 1.1 million senior enrollees in five months; low-income patients still struggle.",
-   "STAT"
+   "BRKR",
+   "Tools",
+   "Bruker launched OpenVue, a single-objective light-sheet microscope with adaptive optics for imaging organoids and thick tissues.",
+   "News-Medical"
   ]
  ],
  "meta": [
