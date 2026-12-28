@@ -1,38 +1,9 @@
 {
- "columns": [
-  "date",
-  "tickers",
-  "topic",
-  "headline",
-  "source"
- ],
+ "columns": ["date","tickers","topic","headline","source"],
  "data": [
-  [
-   "2026-12-27",
-   "GSK",
-   "Big pharma",
-   "GSK began a global Phase III study of over 16,000 adults testing whether Shingrix lowers heart attack and stroke risk.",
-   "Simply Wall St"
-  ],
-  [
-   "2026-12-25",
-   "JNJ",
-   "Big pharma",
-   "China's regulator cleared J&J's under-the-skin Rybrevant as monotherapy for previously treated EGFR exon 20 insertion lung cancer.",
-   "Flcube"
-  ],
-  [
-   "2026-12-25",
-   "",
-   "Biotech",
-   "Junshi's six-year JUPITER-02 follow-up of toripalimab in nasopharyngeal cancer was published in the Journal of Clinical Oncology.",
-   "GlobeNewswire"
-  ]
+  ["2026-12-28","","Biotech","FDA accepted Rafael Holdings' remibetadex application for Niemann-Pick type C with priority review and a June 2027 decision date.","GlobeNewswire"],
+  ["2026-12-28","","Biotech","China's drug regulator accepted Innovent's filing for efdamrofusp alfa, a bispecific antibody for wet age-related macular degeneration.","PR Newswire"],
+  ["2026-12-27","GSK","Big pharma","GSK began a global Phase III study of over 16,000 adults testing whether Shingrix lowers heart attack and stroke risk.","Simply Wall St"]
  ],
- "meta": [
-  {
-   "label": "Method",
-   "value": "Material news on large pharma, biotech and the companies in the indices, from news searches. Each line is a one-sentence summary written for this page, not the publisher's headline; links are not kept. Tickers are tagged only when the item is about that company. Only the last three days are kept."
-  }
- ]
+ "meta": [{"label":"Method","value":"Material news on large pharma, biotech and the companies in the indices, from news searches. Each line is a one-sentence summary written for this page, not the publisher's headline; links are not kept. Tickers are tagged only when the item is about that company. Only the last three days are kept."}]
 }
