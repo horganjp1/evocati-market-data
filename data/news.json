@@ -1,8 +1,11 @@
 {
  "columns": ["date","tickers","topic","headline","source"],
  "data": [
+  ["2026-12-28","NVO","Big pharma","US trade commission published notice of Novo Nordisk's complaint seeking to bar semaglutide imports from 32 overseas firms.","World Today News"],
+  ["2026-12-28","","Biotech","Medicus Pharma said FDA feedback supports starting its Phase 2b/3 teverelix study in advanced prostate cancer.","BioSpace"],
   ["2026-12-28","","Biotech","FDA accepted Rafael Holdings' remibetadex application for Niemann-Pick type C with priority review and a June 2027 decision date.","GlobeNewswire"],
   ["2026-12-28","","Biotech","China's drug regulator accepted Innovent's filing for efdamrofusp alfa, a bispecific antibody for wet age-related macular degeneration.","PR Newswire"],
+  ["2026-12-27","","Biotech","Eisai and Biogen began selling the at-home weekly injectable form of Leqembi in China for starting Alzheimer's treatment.","GlobeNewswire"],
   ["2026-12-27","GSK","Big pharma","GSK began a global Phase III study of over 16,000 adults testing whether Shingrix lowers heart attack and stroke risk.","Simply Wall St"]
  ],
  "meta": [{"label":"Method","value":"Material news on large pharma, biotech and the companies in the indices, from news searches. Each line is a one-sentence summary written for this page, not the publisher's headline; links are not kept. Tickers are tagged only when the item is about that company. Only the last three days are kept."}]
