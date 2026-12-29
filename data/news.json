@@ -1,6 +1,14 @@
 {
  "columns": ["date","tickers","topic","headline","source"],
  "data": [
+  ["2026-12-29","MRK","Biotech","FDA agreed to review Samsung Bioepis's application for SB27, a proposed biosimilar of Merck's Keytruda.","Business Wire"],
+  ["2026-12-29","","Bioprocessing","Samsung Biologics enlarged a European drugmaker's manufacturing contract by 180.3 billion won, to 273.8 billion won.","Seoul Economic Daily"],
+  ["2026-12-29","","Bioprocessing","Samsung Biologics' logistics arm now holds about 98% of PolyPeptide after its tender and plans a squeeze-out for the rest.","MoneyToday"],
+  ["2026-12-29","","Policy","FDA cleared a record 70 novel therapies in 2026 through Dec 21, with 61 coming from its drug center.","GeneOnline"],
+  ["2026-12-28","JNJ","Big pharma","Johnson & Johnson closed its purchase of Ollin Biosciences, valued at up to $3.3 billion, adding a late-stage eye-disease antibody.","BioSpace"],
+  ["2026-12-28","","Biotech","Ambros Therapeutics completed its merger with Werewolf Therapeutics together with a $150 million private placement.","BioSpace"],
+  ["2026-12-28","","Diagnostics","A JAMA Neurology study found C2N's PrecivityAD2 Alzheimer's blood test performed consistently in primary and specialty care.","BioSpace"],
+  ["2026-12-28","","Policy","Medicare starts paying negotiated prices for 15 Part D drugs, including Ozempic and Wegovy, on January 1.","Quartz"],
   ["2026-12-28","NVO","Big pharma","US trade commission published notice of Novo Nordisk's complaint seeking to bar semaglutide imports from 32 overseas firms.","World Today News"],
   ["2026-12-28","","Biotech","Medicus Pharma said FDA feedback supports starting its Phase 2b/3 teverelix study in advanced prostate cancer.","BioSpace"],
   ["2026-12-28","","Biotech","FDA accepted Rafael Holdings' remibetadex application for Niemann-Pick type C with priority review and a June 2027 decision date.","GlobeNewswire"],
